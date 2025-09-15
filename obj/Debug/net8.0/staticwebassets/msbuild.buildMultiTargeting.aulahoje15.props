@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\aulahoje15.props" />
+</Project>
